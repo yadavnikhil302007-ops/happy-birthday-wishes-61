@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Chest No 61 ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Background Elements -->
+    <div class="aurora-bg"></div>
+    <div class="shooting-stars-container" id="shootingStarsContainer"></div>
+    <div class="stars-container" id="starsContainer"></div>
+    <div class="balloon-container" id="balloonContainer"></div>
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <!-- Audio Player -->
+    <div class="audio-controls">
+        <button id="musicBtn" onclick="toggleMusic()">
+            <i class="fas fa-music"></i>
+        </button>
+        <audio id="bgMusic" loop src="codes\Main Agar Kahoon Om Shanti Om 128 Kbps.mp3"></audio>
+    </div>
+
+    <!-- Multi-Page Card Navigation -->
+    <nav class="navbar glass-card">
+        <button class="nav-btn active" onclick="switchPage('homePage', this)"><i class="fas fa-birthday-cake"></i> Home</button>
+        <button class="nav-btn" onclick="switchPage('bondPage', this)"><i class="fas fa-heart"></i> Our Bond</button>
+        <button class="nav-btn" onclick="switchPage('mirrorPage', this)"><i class="fas fa-camera"></i> Magic Mirror</button>
+    </nav>
+
+    <div class="main-container">
+
+        <!-- ================= PAGE 1: HOME ================= -->
+        <div id="homePage" class="page-content active-page">
+            <header class="hero-section">
+                <h1 class="animate-pop">Happy Birthday <span class="highlight">Chest No 61 ✨</span></h1>
+                <h2>Astha / Anjali 🎀</h2>
+                <p class="subtitle">"Because of you, I laugh a little more, cry a little less, and smile a lot."</p>
+            </header>
+
+            <section class="tracker-section glass-card">
+                <h3>⏳ Total Time Blessed on Earth</h3>
+                <p class="tracker-note">Since this golden heart was born (19 August 2006):</p>
+                <div class="timeline-display">
+                    <div class="time-box"><span id="lifeYears">00</span><label>Years</label></div>
+                    <div class="time-box"><span id="lifeMonths">00</span><label>Months</label></div>
+                    <div class="time-box"><span id="lifeDays">00</span><label>Days</label></div>
+                    <div class="time-box"><span id="lifeHours">00</span><label>Hours</label></div>
+                    <div class="time-box"><span id="lifeMinutes">00</span><label>Mins</label></div>
+                    <div class="time-box"><span id="lifeSeconds">00</span><label>Secs</label></div>
+                </div>
+                <div class="countdown-status-box">
+                    <h4 id="countdownTitle">Countdown to Next Birthday:</h4>
+                    <div class="mini-countdown" id="miniCountdown">Tracking next milestone...</div>
+                </div>
+            </section>
+
+            <section class="cake-stage-section">
+                <div class="teddy-stage">
+                    <!-- Female Teddy Bear -->
+                    <div class="teddy female-teddy" id="femaleTeddy">
+                        <div class="teddy-ear left"></div><div class="teddy-ear right"></div>
+                        <div class="teddy-head"><div class="blush left"></div><div class="blush right"></div><div class="eye left"></div><div class="eye right"></div><div class="snout"></div></div>
+                        <div class="teddy-body"></div>
+                        <div class="teddy-hand-left"></div><div class="teddy-hand-right"></div>
+                    </div>
+
+                    <!-- 3D Cake -->
+                    <div class="cake" onclick="teddyBlowsCandle()">
+                        <div class="plate"></div>
+                        <div class="layer layer-bottom"></div>
+                        <div class="layer layer-middle"></div>
+                        <div class="layer layer-top"></div>
+                        <div class="candle"><div class="flame" id="cakeFlame"></div></div>
+                    </div>
+
+                    <!-- Male Teddy Bear -->
+                    <div class="teddy male-teddy" id="maleTeddy">
+                        <div class="teddy-ear left"></div><div class="teddy-ear right"></div>
+                        <div class="teddy-head"><div class="eye left"></div><div class="eye right"></div><div class="snout"></div></div>
+                        <div class="teddy-body"></div>
+                        <div class="teddy-hand-left"></div><div class="teddy-hand-right"></div>
+                    </div>
+                </div>
+                <p class="cake-instruction">Click the Cake! Watch the female teddy blow the candle & male teddy clap! 🎂🧸</p>
+
+                <div class="secret-pop-box glass-card" id="secretTeddyWishBox">
+                    <h3>✨ Your Secret Wish is Locked! ✨</h3>
+                    <p>"The candle is out, your wish is sent to the universe! May you clear your exams, smash every hurdle, and achieve your beautiful dream uniform! ✈️🎖️"</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= PAGE 2: OUR BOND ================= -->
+        <div id="bondPage" class="page-content">
+            <section class="envelope-section">
+                <h2>A Message from Chest No. 48 💌</h2>
+                <p class="envelope-note">Click the envelope below to open your special handwritten card</p>
+                <div class="envelope-wrapper" onclick="openLetter()">
+                    <div class="envelope">
+                        <div class="flap"></div>
+                        <div class="card"><p>Click to Read Letter 🫂</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="extra-stories-section">
+                <div class="glass-card story-box">
+                    <h2>Priceless Online Memories & Jokes 🥅😂</h2>
+                    <p id="currentStoryText">Loading memories loop...</p>
+                    <button class="btn-wish" onclick="nextStoryMessage()">Next Inside Joke 🤣</button>
+                </div>
+            </section>
+
+            <section class="wishes-section">
+                <h2>Infinite Wishes Generator 💫</h2>
+                <div class="wish-box glass-card">
+                    <p id="dynamicWishText">Click below to read endless blessings...</p>
+                    <button class="btn-wish" onclick="generateNewWish()">Get Another Wish ✨</button>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= PAGE 3: MAGIC MIRROR ================= -->
+        <div id="mirrorPage" class="page-content">
+            <section class="mirror-section">
+                <h2>🔮 The Glowing Polaroid Mirror</h2>
+                <p class="mirror-note">Strike a beautiful pose! Turn on the mirror, smile, and capture a customized polaroid card directly downloaded to your device!</p>
+                
+                <div class="mirror-container glass-card" id="mirrorFrame">
+                    <video id="webcam" autoplay playsinline></video>
+                    <canvas id="captureCanvas" style="display:none;"></canvas>
+                    <div class="mirror-overlay-text">Chest No 61 ✨</div>
+                </div>
+
+                <div class="mirror-controls">
+                    <button class="btn-wish" onclick="startMirror()"><i class="fas fa-video"></i> Open Mirror</button>
+                    <button class="btn-wish btn-capture" onclick="capturePhoto()"><i class="fas fa-camera"></i> Capture & Save 📸</button>
+                </div>
+            </section>
+
+            <section class="gallery-section">
+                <h2>Memories Grid 📸</h2>
+                <div class="gallery-grid">
+                    <div class="photo-card"><img src="https://i.ibb.co/SDdPPsZ5/Screenshot-2026-07-15-11-35-13-83-965bbf4d18d205f782c6b8409c5773a4.jpg"><p>Pure Gold ✨</p></div>
+                    <div class="photo-card"><img src="https://i.ibb.co/yczSxmdf/IMG-20260715-113809.jpg"><p>Shared Smiles 🌸</p></div>
+                    <div class="photo-card"><img src="https://i.ibb.co/CpbcCcRc/IMG-20260715-113819.jpg"><p>Angel✨🥰</p></div>
+                    <div class="photo-card"><img src="https://i.ibb.co/cc7jKRnT/IMG-20260715-113837.jpg"><p>mene bola tha Earings phen krrr aao aur fir tum phen ke aayi 🫠</p></div>
+                    <div class="photo-card"><img src="https://i.ibb.co/1tbDKQXM/IMG-20260715-113848.jpg"><p>In white u actually looks adorable 🌲</p></div>
+                    <div class="photo-card"><img src="https://i.ibb.co/1YydPdyT/IMG-20260715-113903.jpg"><p>Favourite photo ever </p></div>
+                    <div class="photo-card"><img src="https://i.ibb.co/8q1hVfP/IMG-20260715-113921.jpg"><p>Best time of my life🫠🫠</p></div>
+                    <div class="photo-card"><img src="https://i.ibb.co/jkV9Krdy/IMG-20260715-114117.jpg"><p>Everlasting Bonding 🫂</p></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Handwritten Letter Modal Modal -->
+        <div class="letter-modal" id="letterModal">
+            <div class="letter-content glass-card">
+                <span class="close-btn" onclick="closeLetter()">&times;</span>
+                <h3 style="color: var(--pink); margin-bottom: 15px;">To Chest No. 61 🎀</h3>
+                <div class="letter-text">
+                    <p>Jab tumhe dekha tab laga tha mujhe ki tum shy ho na jyada baat kar pati ho, but I was wrong, tumhari personality tumhara dressing sense ek dum mast aur sabse jyada tum khoobsurat tum us blue dress mein lagti ho, aur tumhare andar mein ek chiz notice ki give up nhi karna, jaise jb rope climbing kar rhi thi tab bhi...</p>
+                    <p>Aur tum pehli ldki jisse meine aaj tak itni baat ki joh mujhe itna jaan paayi abhi tak sirf mere male friends ko pata tha bas par abhi tak इतना bhi nhi pata tha jitna maine tumse share kara apne bare mein aur jis tarah tum logo se coperate karti ho, jese tumne kaha always there for help that was admirable aur tumse pata nhi kyu meri vibes(wife yaad hai mujhe🤭🤣) match hoti hai, aur upar se tumhe bhi calisthenics pata hai.</p>
+                    <p>Sacchai mein you are pure heart. I pray ki tumhara dream, jannat, pyar (airforce) tumhe isi baar mil jaeya aur in future tum jis bhi choose karogi vo lucky ho I am sure. Bas itna hi at last ki tum born with golden heart.</p>
+                    <p>🎂✨ **Happy Birthday, Chest No. 61 ✨** 🥳💖
+
+May this new year of your life bring endless happiness, beautiful memories, and countless reasons to smile. 🌸✨
+You truly deserve every success, every blessing, and every moment of joy. 💫
+Keep believing in yourself because you have something really special within you. 🌷
+May your smile always stay as bright as it is today, and may life always be kind to you. 😊🤍
+Keep shining, keep growing, and keep making everyone around you proud. 🌟
+I hope all your dreams find their way to reality, one by one. 🌈✨
+Never lose your positivity, your confidence, or the beautiful person you are. 💕
+Wishing you good health, lots of laughter, unforgettable moments, and all the happiness in the world. 🎁🎊
+Enjoy your day to the fullest—you've earned every bit of it! 🥰✨
+
+**Once again, Happy Birthday, Chest No. 61 ✨! Have an amazing year ahead.** 🎂🎉🤍
+</p>
+                    <hr>
+                    <p style="text-align: right; font-weight: bold; color: var(--blue);">From Chest No. 48 🫂</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Crafted with ❤️ by Nikhil | Everlasting Bonds</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
